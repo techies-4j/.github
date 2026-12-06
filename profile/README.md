@@ -10,15 +10,17 @@
 <br/><br/>
 
 <a href="https://github.com/techies-4j"><img src="https://img.shields.io/github/followers/techies-4j?style=flat-square&logo=github&logoColor=00D8FF&label=Seguidores&labelColor=121214&color=0A6C99" alt="Seguidores en GitHub" /></a>
-<img src="https://img.shields.io/badge/dynamic/json?style=flat-square&logo=github&logoColor=00D8FF&label=Repositorios&labelColor=121214&color=0A6C99&query=public_repos&url=https%3A%2F%2Fapi.github.com%2Fusers%2Ftechies-4j" alt="Repositorios públicos" />
 <img src="https://komarev.com/ghpvc/?username=techies-4j&label=Visitas&color=0A6C99&style=flat-square" alt="Visitas al perfil" />
 <img src="https://img.shields.io/badge/Bolivia-121214?style=flat-square&logo=googlemaps&logoColor=00D8FF" alt="Ubicación: Bolivia" />
 
 </div>
 
----
+<br/>
 
-## 🐱 Quiénes somos
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/techies-4j/.github/main/profile/assets/titulo-quienes-somos-oscuro.svg" />
+  <img src="https://raw.githubusercontent.com/techies-4j/.github/main/profile/assets/titulo-quienes-somos-claro.svg" alt="Quiénes somos" width="100%" />
+</picture>
 
 **TECHIES** es una empresa de desarrollo de software a medida. Creamos **sistemas de gestión** y **aplicaciones web y móviles** que convierten las ideas de nuestros clientes en herramientas digitales **confiables, seguras y fáciles de usar**.
 
@@ -41,9 +43,12 @@ Empezamos escuchando y entendiendo el problema antes de proponer una solución. 
 
 </details>
 
----
+<br/>
 
-## 🛠️ Qué hacemos
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/techies-4j/.github/main/profile/assets/titulo-que-hacemos-oscuro.svg" />
+  <img src="https://raw.githubusercontent.com/techies-4j/.github/main/profile/assets/titulo-que-hacemos-claro.svg" alt="Qué hacemos" width="100%" />
+</picture>
 
 <div align="center">
 
@@ -62,9 +67,12 @@ Empezamos escuchando y entendiendo el problema antes de proponer una solución. 
 
 </details>
 
----
+<br/>
 
-## 🚀 Cómo trabajamos
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/techies-4j/.github/main/profile/assets/titulo-como-trabajamos-oscuro.svg" />
+  <img src="https://raw.githubusercontent.com/techies-4j/.github/main/profile/assets/titulo-como-trabajamos-claro.svg" alt="Cómo trabajamos" width="100%" />
+</picture>
 
 <div align="center">
 
@@ -83,9 +91,12 @@ Empezamos escuchando y entendiendo el problema antes de proponer una solución. 
 
 </details>
 
----
+<br/>
 
-## ✨ Por qué TECHIES
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/techies-4j/.github/main/profile/assets/titulo-porque-techies-oscuro.svg" />
+  <img src="https://raw.githubusercontent.com/techies-4j/.github/main/profile/assets/titulo-porque-techies-claro.svg" alt="Por qué TECHIES" width="100%" />
+</picture>
 
 <div align="center">
 
@@ -105,9 +116,12 @@ Empezamos escuchando y entendiendo el problema antes de proponer una solución. 
 
 </details>
 
----
+<br/>
 
-## 💙 Nuestros valores
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/techies-4j/.github/main/profile/assets/titulo-valores-oscuro.svg" />
+  <img src="https://raw.githubusercontent.com/techies-4j/.github/main/profile/assets/titulo-valores-claro.svg" alt="Nuestros valores" width="100%" />
+</picture>
 
 <div align="center">
 
@@ -129,9 +143,12 @@ Empezamos escuchando y entendiendo el problema antes de proponer una solución. 
 
 </details>
 
----
+<br/>
 
-## ⚙️ Tecnologías
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/techies-4j/.github/main/profile/assets/titulo-tecnologias-oscuro.svg" />
+  <img src="https://raw.githubusercontent.com/techies-4j/.github/main/profile/assets/titulo-tecnologias-claro.svg" alt="Tecnologías" width="100%" />
+</picture>
 
 <div align="center">
 
@@ -152,57 +169,62 @@ Empezamos escuchando y entendiendo el problema antes de proponer una solución. 
 
 </details>
 
----
-
-## 📂 Proyectos
-
-La mayoría de nuestros proyectos son de clientes y son privados. Si quieres ver casos de éxito o una demo, [escríbenos por correo](mailto:techies4j@gmail.com) o [por WhatsApp](https://wa.me/59157342004).
-
----
-
-## ❓ Preguntas frecuentes
-
-<details>
-<summary><b>¿Qué tipo de software desarrollan?</b></summary>
 <br/>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/techies-4j/.github/main/profile/assets/titulo-proyectos-oscuro.svg" />
+  <img src="https://raw.githubusercontent.com/techies-4j/.github/main/profile/assets/titulo-proyectos-claro.svg" alt="Proyectos" width="100%" />
+</picture>
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/techies-4j/.github/main/profile/assets/proyectos.svg" alt="Confidencialidad primero: la mayoría de nuestros proyectos son de clientes y son privados. Si quieres ver casos de éxito o una demo, escríbenos." width="100%" />
+
+<br/><br/>
+
+<a href="mailto:techies4j@gmail.com"><img src="https://raw.githubusercontent.com/techies-4j/.github/main/profile/assets/btn-correo.svg" alt="Escríbenos por correo: techies4j@gmail.com" height="52" /></a>&nbsp;&nbsp;<a href="https://wa.me/59157342004"><img src="https://raw.githubusercontent.com/techies-4j/.github/main/profile/assets/btn-whatsapp.svg" alt="Escríbenos por WhatsApp: +591 57342004" height="52" /></a>
+
+</div>
+
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/techies-4j/.github/main/profile/assets/titulo-preguntas-oscuro.svg" />
+  <img src="https://raw.githubusercontent.com/techies-4j/.github/main/profile/assets/titulo-preguntas-claro.svg" alt="Preguntas frecuentes" width="100%" />
+</picture>
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/techies-4j/.github/main/profile/assets/preguntas.svg" alt="Preguntas frecuentes sobre TECHIES" width="100%" />
+
+</div>
+
+<details>
+<summary><b>Ver en texto</b></summary>
+<br/>
+
+**¿Qué tipo de software desarrollan?**
 Software a medida: sistemas de gestión (inventarios, clientes, facturación, reportes), aplicaciones web, paneles administrativos y aplicaciones móviles.
 
-</details>
 
-<details>
-<summary><b>¿Cómo es el proceso de trabajo?</b></summary>
-<br/>
-
+**¿Cómo es el proceso de trabajo?**
 Escuchamos tu idea, proponemos alcance, etapas y cronograma, desarrollamos con avances claros y lanzamos con soporte posterior.
 
-</details>
 
-<details>
-<summary><b>¿Con qué tecnologías trabajan?</b></summary>
-<br/>
-
+**¿Con qué tecnologías trabajan?**
 Laravel, Elysia, NestJS y Express.js en backend; Vue, React y Solid en frontend; Flutter (Dart) y React Native para móviles; PostgreSQL, MySQL y SQLite como bases de datos.
 
-</details>
 
-<details>
-<summary><b>¿Cuánto cuesta un proyecto?</b></summary>
-<br/>
-
+**¿Cuánto cuesta un proyecto?**
 Depende del alcance. Antes de empezar te enviamos una propuesta clara con costos, etapas y plazos.
 
-</details>
 
-<details>
-<summary><b>¿Cómo los contacto?</b></summary>
-<br/>
-
+**¿Cómo los contacto?**
 Por correo a [techies4j@gmail.com](mailto:techies4j@gmail.com) o por WhatsApp al [+591 57342004](https://wa.me/59157342004). Cuéntanos qué proceso quieres mejorar y para cuándo lo necesitas.
 
 </details>
 
----
+<br/>
 
 <div align="center">
 
