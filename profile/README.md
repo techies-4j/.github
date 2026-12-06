@@ -1,35 +1,28 @@
-<!-- Animated header -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B2A3F,50:0077B6,100:00D8FF&height=240&section=header&text=TECHIES&fontSize=90&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=Software%20a%20medida%20%C2%B7%20Sistemas%20de%20gesti%C3%B3n%20%C2%B7%20Apps%20web%20y%20m%C3%B3viles&descSize=18&descAlignY=58" alt="TECHIES: software a medida, sistemas de gestión y aplicaciones web y móviles" width="100%" />
-</p>
+<div align="center">
 
-<!-- Typing animation -->
-<p align="center">
-  <a href="https://wa.me/59157342004">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=00D8FF&center=true&vCenter=true&width=720&lines=%F0%9F%90%B1+Creciendo+contigo%2C+proyecto+a+proyecto.;%F0%9F%93%8A+Sistemas+de+gesti%C3%B3n+que+ordenan+tu+negocio;%F0%9F%8C%90+Aplicaciones+web+r%C3%A1pidas+y+optimizadas;%F0%9F%93%B1+Apps+m%C3%B3viles+para+Android+e+iOS;%F0%9F%92%A1+%C2%BFTienes+una+idea%3F+Hag%C3%A1mosla+realidad" alt="Creciendo contigo, proyecto a proyecto" />
-  </a>
-</p>
+<img src="https://raw.githubusercontent.com/techies-4j/.github/main/profile/assets/header.svg" alt="TECHIES: desarrollo de software a medida, sistemas de gestión y aplicaciones web y móviles. Creciendo contigo, proyecto a proyecto." width="100%" />
 
-<p align="center">
-  <a href="mailto:techies4j@gmail.com"><img src="https://img.shields.io/badge/Correo-techies4j%40gmail.com-00D8FF?style=for-the-badge&logo=gmail&logoColor=white&labelColor=121214" alt="Correo" /></a>
-  <a href="https://wa.me/59157342004"><img src="https://img.shields.io/badge/WhatsApp-%2B591%2057342004-25D366?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=121214" alt="WhatsApp" /></a>
-  <a href="https://github.com/techies-4j"><img src="https://img.shields.io/badge/GitHub-techies--4j-00D8FF?style=for-the-badge&logo=github&logoColor=white&labelColor=121214" alt="GitHub" /></a>
-</p>
+<br/><br/>
 
-<p align="center">
-  <a href="https://github.com/techies-4j"><img src="https://img.shields.io/github/followers/techies-4j?style=flat-square&logo=github&label=Seguidores&labelColor=121214&color=00D8FF" alt="Seguidores" /></a>
-  <img src="https://img.shields.io/badge/dynamic/json?style=flat-square&logo=github&label=Repositorios&labelColor=121214&color=00D8FF&query=public_repos&url=https%3A%2F%2Fapi.github.com%2Fusers%2Ftechies-4j" alt="Repositorios" />
-  <img src="https://img.shields.io/badge/%F0%9F%93%8D_Ubicaci%C3%B3n-Bolivia-00D8FF?style=flat-square&labelColor=121214" alt="Bolivia" />
-  <img src="https://komarev.com/ghpvc/?username=techies-4j&label=Visitas&color=00D8FF&style=flat-square" alt="Visitas al perfil" />
-</p>
+<a href="mailto:techies4j@gmail.com"><img src="https://raw.githubusercontent.com/techies-4j/.github/main/profile/assets/btn-correo.svg" alt="Escríbenos por correo: techies4j@gmail.com" height="52" /></a>&nbsp;&nbsp;
+<a href="https://wa.me/59157342004"><img src="https://raw.githubusercontent.com/techies-4j/.github/main/profile/assets/btn-whatsapp.svg" alt="Escríbenos por WhatsApp: +591 57342004" height="52" /></a>
+
+<br/><br/>
+
+<a href="https://github.com/techies-4j"><img src="https://img.shields.io/github/followers/techies-4j?style=flat-square&logo=github&logoColor=00D8FF&label=Seguidores&labelColor=121214&color=0A6C99" alt="Seguidores en GitHub" /></a>
+<img src="https://img.shields.io/badge/dynamic/json?style=flat-square&logo=github&logoColor=00D8FF&label=Repositorios&labelColor=121214&color=0A6C99&query=public_repos&url=https%3A%2F%2Fapi.github.com%2Fusers%2Ftechies-4j" alt="Repositorios públicos" />
+<img src="https://komarev.com/ghpvc/?username=techies-4j&label=Visitas&color=0A6C99&style=flat-square" alt="Visitas al perfil" />
+<img src="https://img.shields.io/badge/Bolivia-121214?style=flat-square&logo=googlemaps&logoColor=00D8FF" alt="Ubicación: Bolivia" />
+
+</div>
 
 ---
 
-## 👋 Quiénes somos
+## 🐱 Quiénes somos
 
-En **TECHIES** desarrollamos **software a medida** que convierte las ideas de nuestros clientes en herramientas digitales **confiables, seguras y fáciles de usar**: sistemas de gestión, aplicaciones web y aplicaciones móviles.
+**TECHIES** es una empresa de desarrollo de software a medida. Creamos **sistemas de gestión** y **aplicaciones web y móviles** que convierten las ideas de nuestros clientes en herramientas digitales **confiables, seguras y fáciles de usar**.
 
-Empezamos escuchando y entendiendo el problema antes de proponer una solución. Después te acompañamos desde la idea hasta la puesta en marcha, con comunicación clara y reglas transparentes en plazos, costos y alcances.
+Empezamos escuchando y entendiendo el problema antes de proponer una solución. Te acompañamos desde la idea hasta la puesta en marcha, con comunicación clara y reglas transparentes en plazos, costos y alcances.
 
 <table>
 <tr>
@@ -37,7 +30,7 @@ Empezamos escuchando y entendiendo el problema antes de proponer una solución. 
 
 ### 🎯 Misión
 
-Acompañar a quienes tienen una idea desde su origen hasta la puesta en marcha, optimizando sus procesos e impulsando sus proyectos.
+Desarrollar software a medida que convierta las ideas de nuestros clientes en herramientas digitales confiables, seguras y fáciles de usar, acompañándolos desde su origen hasta la puesta en marcha, optimizando sus procesos e impulsando sus proyectos.
 
 </td>
 <td width="50%" valign="top">
@@ -50,113 +43,118 @@ Ser el aliado tecnológico de quienes quieren llevar una idea a la realidad, cre
 </tr>
 </table>
 
+> **Nuestra propuesta:** para personas y organizaciones que quieren convertir una idea en una herramienta digital, desarrollamos software a medida con acompañamiento de principio a fin, comunicación clara y reglas transparentes en plazos y alcances, para que avancen con seguridad y sin complicaciones técnicas.
+
 ---
 
 ## 🛠️ Qué hacemos
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<div align="center">
 
-### 📊 Sistemas de gestión
+<img src="https://raw.githubusercontent.com/techies-4j/.github/main/profile/assets/que-hacemos.svg" alt="Qué hacemos: sistemas de gestión, aplicaciones web, aplicaciones móviles y software a medida" width="100%" />
 
-Ordenamos y optimizamos los procesos de tu organización: inventarios, clientes, reportes, facturación y más.
+</div>
 
-</td>
-<td width="50%" valign="top">
+<details>
+<summary><b>Ver en texto</b></summary>
+<br/>
 
-### 🌐 Aplicaciones web
+- **Sistemas de gestión:** ordenamos y optimizamos los procesos de tu organización: inventarios, clientes, reportes, facturación y más.
+- **Aplicaciones web:** plataformas, paneles administrativos y sitios rápidos, optimizados para buscadores (SEO) y fáciles de usar.
+- **Aplicaciones móviles:** tu proyecto siempre a la mano, con una experiencia pensada para Android e iOS.
+- **Software a medida:** nada de soluciones genéricas: entendemos tu proceso y luego diseñamos la herramienta.
 
-Plataformas, paneles administrativos y sitios rápidos, optimizados para buscadores (SEO) y fáciles de usar.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 📱 Aplicaciones móviles
-
-Tu proyecto siempre a la mano, con una experiencia pensada para Android e iOS.
-
-</td>
-<td width="50%" valign="top">
-
-### 🧩 Software a medida
-
-Nada de soluciones genéricas: entendemos tu proceso y luego diseñamos la herramienta.
-
-</td>
-</tr>
-</table>
+</details>
 
 ---
 
 ## 🚀 Cómo trabajamos
 
-```mermaid
-flowchart LR
-    A["👂 1. Escuchamos<br/>Entendemos tu idea<br/>antes de proponer"] --> B["📝 2. Proponemos<br/>Alcance, etapas,<br/>cronograma y costos"]
-    B --> C["💻 3. Desarrollamos<br/>Avances visibles y<br/>entregas parciales"]
-    C --> D["🚀 4. Lanzamos<br/>Puesta en marcha<br/>y soporte"]
+<div align="center">
 
-    classDef step fill:#121214,stroke:#00D8FF,stroke-width:2px,color:#FFFFFF;
-    class A,B,C,D step;
-```
+<img src="https://raw.githubusercontent.com/techies-4j/.github/main/profile/assets/como-trabajamos.svg" alt="Cómo trabajamos: 1 Escuchamos, 2 Proponemos, 3 Desarrollamos, 4 Lanzamos" width="100%" />
+
+</div>
+
+<details>
+<summary><b>Ver en texto</b></summary>
+<br/>
+
+1. **Escuchamos:** entendemos tu idea o tu proceso antes de proponer nada.
+2. **Proponemos:** alcance, etapas y cronograma claros, con costos definidos.
+3. **Desarrollamos:** avances visibles, entregas parciales y cero sorpresas.
+4. **Lanzamos:** puesta en marcha y soporte para que sigas creciendo.
+
+</details>
 
 ---
 
 ## ✨ Por qué TECHIES
 
-| | Cualidad | Qué significa |
-|:-:|----------|---------------|
-| 🤝 | **Cercanos** | Lenguaje claro y trato directo, sin tecnicismos innecesarios. |
-| ✅ | **Confiables** | Cumplimos plazos y explicamos con transparencia. |
-| ⚡ | **Ágiles** | Respuestas rápidas y procesos simples, sin burocracia. |
-| 🎨 | **Modernos** | Diseño actual y tecnología al día. |
-| 🔍 | **Curiosos** | Hacemos preguntas y entendemos tu problema antes de proponer. |
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/techies-4j/.github/main/profile/assets/porque-techies.svg" alt="Por qué TECHIES: cercanos, confiables, ágiles, modernos y curiosos" width="100%" />
+
+</div>
+
+<details>
+<summary><b>Ver en texto</b></summary>
+<br/>
+
+- **Cercanos:** lenguaje claro y trato directo, sin tecnicismos innecesarios.
+- **Confiables:** cumplimos plazos y explicamos con transparencia.
+- **Ágiles:** respuestas rápidas y procesos simples, sin burocracia.
+- **Modernos:** diseño actual y tecnología al día.
+- **Curiosos:** hacemos preguntas y entendemos tu problema antes de proponer.
+
+</details>
 
 ---
 
 ## 💙 Nuestros valores
 
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/techies-4j/.github/main/profile/assets/valores.svg" alt="Nuestros valores: confianza, compromiso, calidad, transparencia y colaboración" width="100%" />
+
+</div>
+
+<details>
+<summary><b>Ver en texto</b></summary>
+<br/>
+
 | Valor | Lo que significa |
 |-------|------------------|
-| 🔒 **Confianza** | Cumplimos lo que prometemos y cuidamos la información de nuestros clientes. |
-| 🎯 **Compromiso** | Acompañamos cada proyecto desde la idea hasta la puesta en marcha. |
-| 🏆 **Calidad** | Entregamos software que funciona bien, es seguro y fácil de usar. |
-| 🔎 **Transparencia** | Somos claros en plazos, costos y alcances. |
-| 🤲 **Colaboración** | Trabajamos junto al cliente y entre el equipo como un solo grupo. |
+| **Confianza** | Cumplimos lo que prometemos y cuidamos la información de nuestros clientes. |
+| **Compromiso** | Acompañamos cada proyecto desde la idea hasta la puesta en marcha. |
+| **Calidad** | Entregamos software que funciona bien, es seguro y fácil de usar. |
+| **Transparencia** | Somos claros en plazos, costos y alcances. |
+| **Colaboración** | Trabajamos junto al cliente y entre el equipo como un solo grupo. |
+
+</details>
 
 ---
 
 ## ⚙️ Tecnologías
 
-<table align="center">
-<tr>
-<td align="center" width="140"><b>Frontend</b></td>
-<td><img src="https://skillicons.dev/icons?i=vue,react,solidjs,tailwind&theme=dark" alt="Vue.js, React, SolidJS, Tailwind CSS" /></td>
-</tr>
-<tr>
-<td align="center"><b>Backend</b></td>
-<td><img src="https://skillicons.dev/icons?i=laravel,elysia,nestjs,express&theme=dark" alt="Laravel, Elysia, NestJS, Express.js" /></td>
-</tr>
-<tr>
-<td align="center"><b>Móvil</b></td>
-<td><img src="https://skillicons.dev/icons?i=flutter,react&theme=dark" alt="Flutter, React Native" /></td>
-</tr>
-<tr>
-<td align="center"><b>Lenguajes</b></td>
-<td><img src="https://skillicons.dev/icons?i=js,ts,php,py,dart&theme=dark" alt="JavaScript, TypeScript, PHP, Python, Dart" /></td>
-</tr>
-<tr>
-<td align="center"><b>Bases de datos</b></td>
-<td><img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite&theme=dark" alt="PostgreSQL, MySQL, SQLite" /></td>
-</tr>
-<tr>
-<td align="center"><b>DevOps</b></td>
-<td><img src="https://skillicons.dev/icons?i=git,github&theme=dark" alt="Git, GitHub" /></td>
-</tr>
-</table>
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/techies-4j/.github/main/profile/assets/tecnologias.svg" alt="Tecnologías. Frontend: Vue.js, React, SolidJS, Tailwind CSS. Backend: Laravel, Elysia, NestJS, Express.js. Móvil: Flutter, React Native. Lenguajes: JavaScript, TypeScript, PHP, Python, Dart. Datos: PostgreSQL, MySQL, SQLite. DevOps: Git, GitHub." width="100%" />
+
+</div>
+
+<details>
+<summary><b>Ver en texto</b></summary>
+<br/>
+
+- **Frontend:** Vue.js, React, SolidJS, Tailwind CSS
+- **Backend:** Laravel, Elysia, NestJS, Express.js
+- **Móvil:** Flutter, React Native
+- **Lenguajes:** JavaScript, TypeScript, PHP, Python, Dart
+- **Datos:** PostgreSQL, MySQL, SQLite
+- **DevOps:** Git, GitHub
+
+</details>
 
 ---
 
@@ -196,7 +194,15 @@ Laravel, Elysia, NestJS y Express.js en backend; Vue, React y Solid en frontend;
 <summary><b>¿Cuánto cuesta un proyecto?</b></summary>
 <br/>
 
-Depende del alcance. Te enviamos una propuesta clara con costos, etapas y plazos antes de empezar.
+Depende del alcance. Antes de empezar te enviamos una propuesta clara con costos, etapas y plazos.
+
+</details>
+
+<details>
+<summary><b>¿Cómo los contacto?</b></summary>
+<br/>
+
+Por correo a [techies4j@gmail.com](mailto:techies4j@gmail.com) o por WhatsApp al [+591 57342004](https://wa.me/59157342004). Cuéntanos qué proceso quieres mejorar y para cuándo lo necesitas.
 
 </details>
 
@@ -204,23 +210,24 @@ Depende del alcance. Te enviamos una propuesta clara con costos, etapas y plazos
 
 <div align="center">
 
-## 💡 ¿Tienes una idea?
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=700&lines=Cu%C3%A9ntanos+qu%C3%A9+proceso+te+quita+m%C3%A1s+tiempo+hoy.;Te+respondemos+con+una+propuesta+clara.;Alcance%2C+etapas+y+cronograma." alt="Cuéntanos qué proceso te quita más tiempo hoy. Te respondemos con una propuesta clara: alcance, etapas y cronograma." />
+<a href="https://wa.me/59157342004"><img src="https://raw.githubusercontent.com/techies-4j/.github/main/profile/assets/cta.svg" alt="¿Tienes una idea? Cuéntanos qué proceso te quita más tiempo hoy. Te respondemos con una propuesta clara: alcance, etapas y cronograma." width="100%" /></a>
 
 <br/><br/>
 
-<a href="mailto:techies4j@gmail.com"><img src="https://img.shields.io/badge/Escr%C3%ADbenos-techies4j%40gmail.com-00D8FF?style=for-the-badge&logo=gmail&logoColor=white&labelColor=121214" alt="Escríbenos por correo" /></a>
-<a href="https://wa.me/59157342004"><img src="https://img.shields.io/badge/WhatsApp-%2B591%2057342004-25D366?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=121214" alt="Escríbenos por WhatsApp" /></a>
+<a href="mailto:techies4j@gmail.com"><img src="https://raw.githubusercontent.com/techies-4j/.github/main/profile/assets/btn-idea.svg" alt="Cuéntanos tu idea" height="52" /></a>
 
 <br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/techies-4j/.github/main/profile/assets/logo-horizontal-oscuro.png" />
+  <img src="https://raw.githubusercontent.com/techies-4j/.github/main/profile/assets/logo-horizontal-claro.png" alt="TECHIES" height="44" />
+</picture>
+
+<sub>Creciendo contigo, proyecto a proyecto.</sub>
 
 <sub>software a medida · desarrollo web · apps móviles · sistemas de gestión · Laravel · Elysia · NestJS · Express · Vue · Solid · Flutter · React Native</sub>
 
 </div>
-
-<!-- Animated footer -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D8FF,50:0077B6,100:0B2A3F&height=120&section=footer" alt="" width="100%" />
 
 <!--
 WHERE THIS README IS SHOWN
@@ -228,8 +235,10 @@ WHERE THIS README IS SHOWN
   PUBLIC repo named exactly like the account: github.com/techies-4j/techies-4j (README.md at the root).
   Copy this file there. If the account becomes an organization, this file (.github/profile/README.md)
   is shown automatically instead.
+- Images load from techies-4j/.github/profile/assets: do not delete that repo or folder.
 
 PENDING (add when available)
-- Website and TikTok badges with the real URL and handle.
+- Website: add btn-web.svg linked to the real URL.
+- TikTok: add btn-tiktok.svg linked to the real handle.
 - Team section and pinned project cards once there are public repos.
 -->
