@@ -24,26 +24,22 @@
 
 Empezamos escuchando y entendiendo el problema antes de proponer una solución. Te acompañamos desde la idea hasta la puesta en marcha, con comunicación clara y reglas transparentes en plazos, costos y alcances.
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<div align="center">
 
-### 🎯 Misión
+<img src="https://raw.githubusercontent.com/techies-4j/.github/main/profile/assets/quienes-somos.svg" alt="Misión, visión y propuesta de valor de TECHIES" width="100%" />
 
-Desarrollar software a medida que convierta las ideas de nuestros clientes en herramientas digitales confiables, seguras y fáciles de usar, acompañándolos desde su origen hasta la puesta en marcha, optimizando sus procesos e impulsando sus proyectos.
+</div>
 
-</td>
-<td width="50%" valign="top">
+<details>
+<summary><b>Ver en texto</b></summary>
+<br/>
 
-### 🔭 Visión
+- **Misión:** En TECHIES desarrollamos software a medida que convierte las ideas de nuestros clientes en herramientas digitales confiables, seguras y fáciles de usar. Acompañamos a quienes tienen una idea desde su origen hasta la puesta en marcha, optimizando sus procesos e impulsando sus proyectos.
+- **Visión:** Ser el aliado tecnológico de quienes quieren llevar una idea a la realidad, creciendo junto a cada proyecto que desarrollamos.
+- **Propuesta de valor:** Para personas y organizaciones que quieren convertir una idea en una herramienta digital, desarrollamos software a medida con acompañamiento de principio a fin, comunicación clara y reglas transparentes en plazos y alcances, para que avancen con seguridad y sin complicaciones técnicas.
+- **Eslogan:** Creciendo contigo, proyecto a proyecto.
 
-Ser el aliado tecnológico de quienes quieren llevar una idea a la realidad, creciendo junto a cada proyecto que desarrollamos.
-
-</td>
-</tr>
-</table>
-
-> **Nuestra propuesta:** para personas y organizaciones que quieren convertir una idea en una herramienta digital, desarrollamos software a medida con acompañamiento de principio a fin, comunicación clara y reglas transparentes en plazos y alcances, para que avancen con seguridad y sin complicaciones técnicas.
+</details>
 
 ---
 
