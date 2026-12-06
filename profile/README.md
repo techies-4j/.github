@@ -1,22 +1,27 @@
-<div align="center">
+<!-- Animated header -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B2A3F,50:0077B6,100:00D8FF&height=240&section=header&text=TECHIES&fontSize=90&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=Software%20a%20medida%20%C2%B7%20Sistemas%20de%20gesti%C3%B3n%20%C2%B7%20Apps%20web%20y%20m%C3%B3viles&descSize=18&descAlignY=58" alt="TECHIES: software a medida, sistemas de gestión y aplicaciones web y móviles" width="100%" />
+</p>
 
-# 🐱 TECHIES
+<!-- Typing animation -->
+<p align="center">
+  <a href="https://wa.me/59157342004">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=00D8FF&center=true&vCenter=true&width=720&lines=%F0%9F%90%B1+Creciendo+contigo%2C+proyecto+a+proyecto.;%F0%9F%93%8A+Sistemas+de+gesti%C3%B3n+que+ordenan+tu+negocio;%F0%9F%8C%90+Aplicaciones+web+r%C3%A1pidas+y+optimizadas;%F0%9F%93%B1+Apps+m%C3%B3viles+para+Android+e+iOS;%F0%9F%92%A1+%C2%BFTienes+una+idea%3F+Hag%C3%A1mosla+realidad" alt="Creciendo contigo, proyecto a proyecto" />
+  </a>
+</p>
 
-### Desarrollo de software a medida · Sistemas de gestión · Aplicaciones web y móviles
+<p align="center">
+  <a href="mailto:techies4j@gmail.com"><img src="https://img.shields.io/badge/Correo-techies4j%40gmail.com-00D8FF?style=for-the-badge&logo=gmail&logoColor=white&labelColor=121214" alt="Correo" /></a>
+  <a href="https://wa.me/59157342004"><img src="https://img.shields.io/badge/WhatsApp-%2B591%2057342004-25D366?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=121214" alt="WhatsApp" /></a>
+  <a href="https://github.com/techies-4j"><img src="https://img.shields.io/badge/GitHub-techies--4j-00D8FF?style=for-the-badge&logo=github&logoColor=white&labelColor=121214" alt="GitHub" /></a>
+</p>
 
-*Creciendo contigo, proyecto a proyecto.*
-
-<br/>
-
-[![Correo](https://img.shields.io/badge/Correo-techies4j%40gmail.com-00D8FF?style=for-the-badge&logo=gmail&logoColor=white&labelColor=121214)](mailto:techies4j@gmail.com)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-%2B591%2057342004-25D366?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=121214)](https://wa.me/59157342004)
-[![GitHub](https://img.shields.io/badge/GitHub-techies--4j-00D8FF?style=for-the-badge&logo=github&logoColor=white&labelColor=121214)](https://github.com/techies-4j)
-
-[![Seguidores](https://img.shields.io/github/followers/techies-4j?style=flat-square&logo=github&label=Seguidores&labelColor=121214&color=00D8FF)](https://github.com/techies-4j)
-![Repositorios](https://img.shields.io/badge/dynamic/json?style=flat-square&logo=github&label=Repositorios&labelColor=121214&color=00D8FF&query=public_repos&url=https%3A%2F%2Fapi.github.com%2Fusers%2Ftechies-4j)
-![Bolivia](https://img.shields.io/badge/Ubicaci%C3%B3n-Bolivia-00D8FF?style=flat-square&labelColor=121214)
-
-</div>
+<p align="center">
+  <a href="https://github.com/techies-4j"><img src="https://img.shields.io/github/followers/techies-4j?style=flat-square&logo=github&label=Seguidores&labelColor=121214&color=00D8FF" alt="Seguidores" /></a>
+  <img src="https://img.shields.io/badge/dynamic/json?style=flat-square&logo=github&label=Repositorios&labelColor=121214&color=00D8FF&query=public_repos&url=https%3A%2F%2Fapi.github.com%2Fusers%2Ftechies-4j" alt="Repositorios" />
+  <img src="https://img.shields.io/badge/%F0%9F%93%8D_Ubicaci%C3%B3n-Bolivia-00D8FF?style=flat-square&labelColor=121214" alt="Bolivia" />
+  <img src="https://komarev.com/ghpvc/?username=techies-4j&label=Visitas&color=00D8FF&style=flat-square" alt="Visitas al perfil" />
+</p>
 
 ---
 
@@ -88,12 +93,15 @@ Nada de soluciones genéricas: entendemos tu proceso y luego diseñamos la herra
 
 ## 🚀 Cómo trabajamos
 
-| Paso | Etapa | Qué hacemos |
-|:----:|-------|-------------|
-| **1** | 👂 **Escuchamos** | Entendemos tu idea o tu proceso antes de proponer nada. |
-| **2** | 📝 **Proponemos** | Alcance, etapas y cronograma claros, con costos definidos. |
-| **3** | 💻 **Desarrollamos** | Avances visibles, entregas parciales y cero sorpresas. |
-| **4** | 🚀 **Lanzamos** | Puesta en marcha y soporte para que sigas creciendo. |
+```mermaid
+flowchart LR
+    A["👂 1. Escuchamos<br/>Entendemos tu idea<br/>antes de proponer"] --> B["📝 2. Proponemos<br/>Alcance, etapas,<br/>cronograma y costos"]
+    B --> C["💻 3. Desarrollamos<br/>Avances visibles y<br/>entregas parciales"]
+    C --> D["🚀 4. Lanzamos<br/>Puesta en marcha<br/>y soporte"]
+
+    classDef step fill:#121214,stroke:#00D8FF,stroke-width:2px,color:#FFFFFF;
+    class A,B,C,D step;
+```
 
 ---
 
@@ -123,43 +131,32 @@ Nada de soluciones genéricas: entendemos tu proceso y luego diseñamos la herra
 
 ## ⚙️ Tecnologías
 
-**Frontend**
-
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![SolidJS](https://img.shields.io/badge/SolidJS-2C4F7C?style=for-the-badge&logo=solid&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8)
-
-**Backend**
-
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![Elysia](https://img.shields.io/badge/Elysia-121214?style=for-the-badge&logo=bun&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-
-**Móvil**
-
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-
-**Lenguajes**
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-
-**Bases de datos**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-
-**DevOps**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+<table align="center">
+<tr>
+<td align="center" width="140"><b>Frontend</b></td>
+<td><img src="https://skillicons.dev/icons?i=vue,react,solidjs,tailwind&theme=dark" alt="Vue.js, React, SolidJS, Tailwind CSS" /></td>
+</tr>
+<tr>
+<td align="center"><b>Backend</b></td>
+<td><img src="https://skillicons.dev/icons?i=laravel,elysia,nestjs,express&theme=dark" alt="Laravel, Elysia, NestJS, Express.js" /></td>
+</tr>
+<tr>
+<td align="center"><b>Móvil</b></td>
+<td><img src="https://skillicons.dev/icons?i=flutter,react&theme=dark" alt="Flutter, React Native" /></td>
+</tr>
+<tr>
+<td align="center"><b>Lenguajes</b></td>
+<td><img src="https://skillicons.dev/icons?i=js,ts,php,py,dart&theme=dark" alt="JavaScript, TypeScript, PHP, Python, Dart" /></td>
+</tr>
+<tr>
+<td align="center"><b>Bases de datos</b></td>
+<td><img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite&theme=dark" alt="PostgreSQL, MySQL, SQLite" /></td>
+</tr>
+<tr>
+<td align="center"><b>DevOps</b></td>
+<td><img src="https://skillicons.dev/icons?i=git,github&theme=dark" alt="Git, GitHub" /></td>
+</tr>
+</table>
 
 ---
 
@@ -209,15 +206,21 @@ Depende del alcance. Te enviamos una propuesta clara con costos, etapas y plazos
 
 ## 💡 ¿Tienes una idea?
 
-**Cuéntanos qué proceso te quita más tiempo hoy.**
-Te respondemos con una propuesta clara: alcance, etapas y cronograma.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=700&lines=Cu%C3%A9ntanos+qu%C3%A9+proceso+te+quita+m%C3%A1s+tiempo+hoy.;Te+respondemos+con+una+propuesta+clara.;Alcance%2C+etapas+y+cronograma." alt="Cuéntanos qué proceso te quita más tiempo hoy. Te respondemos con una propuesta clara: alcance, etapas y cronograma." />
 
-[![Escríbenos](https://img.shields.io/badge/Escr%C3%ADbenos-techies4j%40gmail.com-00D8FF?style=for-the-badge&logo=gmail&logoColor=white&labelColor=121214)](mailto:techies4j@gmail.com)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-%2B591%2057342004-25D366?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=121214)](https://wa.me/59157342004)
+<br/><br/>
+
+<a href="mailto:techies4j@gmail.com"><img src="https://img.shields.io/badge/Escr%C3%ADbenos-techies4j%40gmail.com-00D8FF?style=for-the-badge&logo=gmail&logoColor=white&labelColor=121214" alt="Escríbenos por correo" /></a>
+<a href="https://wa.me/59157342004"><img src="https://img.shields.io/badge/WhatsApp-%2B591%2057342004-25D366?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=121214" alt="Escríbenos por WhatsApp" /></a>
+
+<br/><br/>
 
 <sub>software a medida · desarrollo web · apps móviles · sistemas de gestión · Laravel · Elysia · NestJS · Express · Vue · Solid · Flutter · React Native</sub>
 
 </div>
+
+<!-- Animated footer -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D8FF,50:0077B6,100:0B2A3F&height=120&section=footer" alt="" width="100%" />
 
 <!--
 WHERE THIS README IS SHOWN
